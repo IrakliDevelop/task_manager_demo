@@ -1,0 +1,37 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# Flask / instance data
+instance/
+flask_session/
+
+# IDE / tooling
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / sqlite backups
+*.log
+*.sqlite*
+*.db
+
+# Coverage / testing
+.coverage
+htmlcov/
+.pytest_cache/
